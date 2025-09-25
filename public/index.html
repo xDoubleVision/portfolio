@@ -3,26 +3,49 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pink Website</title>
-    <style>
-        body {
-            background-color: #FFB6C1; /* Light pink background */
-            font-family: Arial, sans-serif;
-            display: flex;
-            justify-content: center;
-            align-items: center;
-            height: 100vh;
-            margin: 0;
-        }
-        
-        h1 {
-            color: #333;
-            font-size: 3em;
-            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
-        }
-    </style>
+    <title>kate m</title>
+    <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
-    <h1>Hello</h1>
+    <!-- floating bubble menu -->
+    <div class="bubble-container">
+        <div class="bubble" data-target="#home">
+            <span class="bubble-text">home</span>
+        </div>
+        <div class="bubble" data-target="#about">
+            <span class="bubble-text">about</span>
+        </div>
+        <div class="bubble" data-target="#portfolio">
+            <span class="bubble-text">portfolio</span>
+        </div>
+        <div class="bubble" data-target="#contact">
+            <span class="bubble-text">contact</span>
+        </div>
+    </div>
+
+    <!-- main content -->
+    <main class="main-content">
+        <section id="home" class="hero section">
+            <h1>welcome to my bubble world!</h1>
+            <p>click the floating bubbles to navigate</p>
+        </section>
+        
+        <section id="about" class="section">
+            <h2>about me:</h2>
+            <p>this is the about section</p>
+        </section>
+        
+        <section id="portfolio" class="section">
+            <h2>portfolio:</h2>
+            <p>check out my work here</p>
+        </section>
+        
+        <section id="contact" class="section">
+            <h2>contact:</h2>
+            <p>kathryn.e.mcmahon@gmail.com</p>
+        </section>
+    </main>
+
+    <script src="js/main.js"></script>
 </body>
 </html>
